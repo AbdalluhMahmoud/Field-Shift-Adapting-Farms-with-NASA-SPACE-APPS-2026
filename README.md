@@ -118,7 +118,7 @@ Queried dynamically for the exact drawn field centroid:
 | **01** | **Abdullah Mahmoud** | **Team Lead & Data Analysis** | [@AbdalluhMahmoud](https://github.com/AbdalluhMahmoud) |
 | **02** | Ahmed Mahmoud | Frontend Development | [@AboAsal](https://github.com/AboAsal) |
 | **03** | Ahmed Hassan | Backend Development | [@AhmedHassan-Ahmed](https://github.com/AhmedHassan-Ahmed) |
-| **04** | Osama Mahmoud | Data Collection | [@Osamabably87](https://github.com/Osamabably87) |
+| **04** | Osama Mahmoud | Data Collection & EDA | [@Osamabably87](https://github.com/Osamabably87) |
 | **05** | David Fam | Research & Deploy| [@DavidGirges1](https://github.com/DavidGirges1) |
 | **06** | Georgios Marqus | Evaluation Structure & Criteria | [@GeorgiosMorkos](https://github.com/GeorgiosMorkos) |
 
