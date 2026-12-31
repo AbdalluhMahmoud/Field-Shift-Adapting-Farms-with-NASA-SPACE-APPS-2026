@@ -13,13 +13,13 @@
 
 <br><br>
 
-<img src="assets/nasa-team.jpg" alt="Field Shift Team — NASA Space Apps Challenge 2026" width="520" style="border-radius: 10px;">
-<br><br>
-<img src="assets/zewail-city-space-apps.jpg" alt="Zewail City NASA Space Apps" width="380" style="border-radius: 8px;">
-&nbsp;&nbsp;
-<img src="assets/nasa-space-apps.jpg" alt="NASA Space Apps Logo" width="380" style="border-radius: 8px;">
+<p align="center">
+  <img src="assets/zewail-city-space-apps.jpg" alt="Zewail City NASA Space Apps" height="220">
+  &nbsp;&nbsp;&nbsp;
+  <img src="assets/nasa-space-apps.jpg" alt="NASA Space Apps Logo" height="260">
+</p>
 
-<br><br>
+<br>
 <p><strong>📅 NOVEMBER 13–14, 2026 · 📍 Zewail City Local Event, Giza, Egypt</strong></p>
 
 </div>
